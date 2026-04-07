@@ -23,6 +23,10 @@
 # misc
 .DS_Store
 *.pem
+__pycache__/
+*.py[cod]
+chatbot/.adk/
+chatbot/.venv/
 
 # debug
 npm-debug.log*
@@ -39,3 +43,5 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+workflow_samples

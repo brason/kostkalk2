@@ -1,0 +1,14 @@
+[project]
+name = "kostkalk-chatbot"
+version = "0.1.0"
+description = "Deterministic ADK 2.0 chatbot for KostKalk meal intake."
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk==2.0.0a2",
+    "pydantic",
+    "python-dotenv",
+    "supabase",
+]
+
+[tool.uv]
+package = false
